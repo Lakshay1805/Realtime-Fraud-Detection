@@ -39,3 +39,5 @@ frontend/dist/
 
 # Datasets
 data/
+
+artifacts/model_exp.pkl
