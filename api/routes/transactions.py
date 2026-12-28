@@ -12,7 +12,7 @@ from api.database.crud import (
 )
 from api.schemas.transactions import Transaction
 from api.services.transactions import transaction_processing
-from api.services.simulationClock import simulation_clock
+from api.services.simulation_clock import simulation_clock
 
 from api.metrics import (
     sql_insert_latency,
